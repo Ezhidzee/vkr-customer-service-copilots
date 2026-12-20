@@ -1,0 +1,17 @@
+@startuml
+title M1 · Контекст системы
+skinparam componentStyle rectangle
+rectangle "Оператор\n[Ведёт разговор и проверяет черновик]" as operator <<Person>> #e2e2e2
+rectangle "Операторское приложение\n[Коммуникация и процедура]" as ui <<External system>> #e2e2e2
+rectangle "Аналитик / администратор\n[Определяет схемы и правила]" as admin <<Person>> #e2e2e2
+rectangle "Источники коммуникаций\n[Транскрипции и события]" as sources <<External system>> #e2e2e2
+rectangle "Система обработки коммуникаций\n[События, БР и история; Контекст обращения (КО)]" as system <<System>> #ccebd6
+rectangle "Разрешённый сервис моделей\n[LLM-шлюз и модель]" as models <<External system>> #e2e2e2
+rectangle "Потребители результатов\n[Процедуры и API-клиенты]" as consumer <<External system>> #e2e2e2
+operator --> ui : Работает через
+admin --> system : Настраивает
+ui --> system : События / черновики
+sources --> system : События и текст
+system --> models : Запрос генерации
+system --> consumer : Предоставляет версии
+@enduml

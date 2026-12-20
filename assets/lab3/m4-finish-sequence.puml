@@ -1,0 +1,40 @@
+@startuml
+title M4 · Окончание, повторы и порядок версий
+participant "Kafka" as broker
+participant "Consumer" as ingress
+participant "Inbox / задания" as db
+participant "Worker" as worker
+participant "Источник текста" as text
+participant "Шлюз генерации" as gen
+participant "Сервис контекстов" as store
+broker ->> ingress : CommunicationFinished: ID коммуникации
+ingress -> db : Устойчиво сохранить нормализованное событие
+db --> ingress : COMMIT
+ingress ->> broker : ACK / commit offset после записи
+worker -> db : Создать / получить job; взять lease + token
+alt это повтор того же логического события
+db --> worker : Существующее задание / результат
+else новый запуск
+worker -> text : Проверить доступные фразы и маркер полноты
+text --> worker : Текст и COMPLETE / PARTIAL / UNKNOWN
+worker -> db : Снимок; параметры; revision_order
+worker -> gen : Вызов по зафиксированному входу
+gen --> worker : Кандидат / транспортная ошибка
+alt валидный кандидат; token попытки действителен
+worker -> db : Принять кандидат при актуальном lease_token
+db --> worker : READY_TO_SAVE: неизменяемый пакет + attemptId
+worker -> store : Запись: jobId + серия + revision_order
+store -> store : Транзакция: схема; lock серии; UNIQUE jobId
+alt порядок выше текущего
+store -> store : Предыдущий current=false; новый current=true
+else старое задание завершилось позже нового
+store -> store : Сохранить только историческую версию
+end
+store --> worker : ID сохранённой версии
+worker -> db : SUCCEEDED; ссылка на результат
+else ошибка / срок / устаревшая попытка
+worker -> db : Повтор в пределах политики либо FAILED
+end
+end
+note over broker,store : Потерянный ответ записи: повтор с jobId возвращает ту же версию; повтор LLM после сбоя возможен.
+@enduml

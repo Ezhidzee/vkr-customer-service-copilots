@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2250" height="3060" viewBox="0 0 2250 3060">
+<rect width="100%" height="100%" fill="white"/>
+<text x="50" y="63.56" font-family="Arial,DejaVu Sans,sans-serif" font-size="34" font-weight="700" fill="#18324c">M4 · Окончание, повторы и порядок версий</text>
+<text x="50" y="102.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="400" fill="#52677b">UML sequence · сплошная — сообщение; пунктир — ответ; открытая сплошная — асинхронное событие</text>
+<rect x="70" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="170.33333333333334" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Kafka</text>
+<polyline points="200,235 200,3010" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="370" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="446.0" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Consumer</text>
+<polyline points="500,235 500,3010" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="670" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="718.0" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Inbox / задания</text>
+<polyline points="800,235 800,3010" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="970" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="1062.3385416666667" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Worker</text>
+<polyline points="1100,235 1100,3010" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="1270" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="1311.3385416666667" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Источник текста</text>
+<polyline points="1400,235 1400,3010" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="1570" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="1608.3333333333333" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Шлюз генерации</text>
+<polyline points="1700,235 1700,3010" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="1870" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="1896.3333333333333" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Сервис контекстов</text>
+<polyline points="2000,235 2000,3010" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="205" y="273" width="375.34375" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="212" y="292.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">CommunicationFinished: ID коммуникации</text>
+<polyline points="200,333 500,333" fill="none" stroke="#18324c" stroke-width="2"/>
+<polyline points="486.0,327.0 500,333 486.0,339.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="505" y="363" width="443.9791666666667" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="512" y="382.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Устойчиво сохранить нормализованное событие</text>
+<polyline points="500,423 800,423" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="786.0,417.0 800,423 786.0,429.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="505" y="453" width="89.33333333333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="512" y="472.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">COMMIT</text>
+<polyline points="800,513 500,513" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="514.0,519.0 500,513 514.0,507.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="205" y="543" width="302.6666666666667" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="212" y="562.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">ACK / commit offset после записи</text>
+<polyline points="500,603 200,603" fill="none" stroke="#18324c" stroke-width="2"/>
+<polyline points="214.0,609.0 200,603 214.0,597.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="633" width="389.96875" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="652.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Создать / получить job; взять lease + token</text>
+<polyline points="1100,693 800,693" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="814.0,699.0 800,693 814.0,687.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="65" y="720" width="2110" height="70" rx="0" fill="#f6f8fb" stroke="#8e9faf" stroke-width="2"/>
+<text x="85" y="753.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">alt  это повтор того же логического события</text>
+<rect x="805" y="813" width="331.9375" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="832.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Существующее задание / результат</text>
+<polyline points="800,873 1100,873" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="1086.0,867.0 1100,873 1086.0,879.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<polyline points="65,960 2175,960" fill="none" stroke="#8495a5" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="83" y="911" width="146.66666666666666" height="34.35" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="90" y="932.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">новый запуск</text>
+<rect x="1105" y="993" width="435.3125" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1112" y="1012.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Проверить доступные фразы и маркер полноты</text>
+<polyline points="1100,1053 1400,1053" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1386.0,1047.0 1400,1053 1386.0,1059.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="1105" y="1083" width="395.28125" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1112" y="1102.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Текст и COMPLETE / PARTIAL / UNKNOWN</text>
+<polyline points="1400,1143 1100,1143" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="1114.0,1149.0 1100,1143 1114.0,1137.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="1173" width="317.9895833333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="1192.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Снимок; параметры; revision_order</text>
+<polyline points="1100,1233 800,1233" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="814.0,1239.0 800,1233 814.0,1227.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="1105" y="1263" width="323.9895833333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1112" y="1282.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Вызов по зафиксированному входу</text>
+<polyline points="1100,1323 1700,1323" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1686.0,1317.0 1700,1323 1686.0,1329.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="1105" y="1353" width="303.3229166666667" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1112" y="1372.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Кандидат / транспортная ошибка</text>
+<polyline points="1700,1413 1100,1413" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="1114.0,1419.0 1100,1413 1114.0,1407.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="93" y="1440" width="2054" height="70" rx="0" fill="#f6f8fb" stroke="#8e9faf" stroke-width="2"/>
+<text x="113" y="1473.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">alt  валидный кандидат; token попытки действителен</text>
+<rect x="805" y="1533" width="424.0" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="1552.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Принять кандидат при актуальном lease_token</text>
+<polyline points="1100,1593 800,1593" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="814.0,1599.0 800,1593 814.0,1587.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="1623" width="471.96875" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="1642.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">READY_TO_SAVE: неизменяемый пакет + attemptId</text>
+<polyline points="800,1683 1100,1683" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="1086.0,1677.0 1100,1683 1086.0,1689.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="1105" y="1713" width="341.3333333333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1112" y="1732.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Запись: jobId + серия + revision_order</text>
+<polyline points="1100,1773 2000,1773" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1986.0,1767.0 2000,1773 1986.0,1779.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="1563" y="1807" width="409.9791666666667" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1570" y="1826.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Транзакция: схема; lock серии; UNIQUE jobId</text>
+<polyline points="2000,1857 2090,1857 2090,1887 2000,1887" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="2014.0,1893.0 2000,1887 2014.0,1881.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="121" y="1890" width="1998" height="70" rx="0" fill="#f6f8fb" stroke="#8e9faf" stroke-width="2"/>
+<text x="141" y="1923.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">alt  порядок выше текущего</text>
+<rect x="1563" y="1987" width="416.65625" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1570" y="2006.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Предыдущий current=false; новый current=true</text>
+<polyline points="2000,2037 2090,2037 2090,2067 2000,2067" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="2014.0,2073.0 2000,2067 2014.0,2061.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="121,2130 2119,2130" fill="none" stroke="#8495a5" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="139" y="2081" width="449.3229166666667" height="34.35" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="146" y="2102.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">старое задание завершилось позже нового</text>
+<rect x="1563" y="2167" width="369.9895833333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1570" y="2186.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Сохранить только историческую версию</text>
+<polyline points="2000,2217 2090,2217 2090,2247 2000,2247" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="2014.0,2253.0 2000,2247 2014.0,2241.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="121,1960 121,2300 2119,2300 2119,1960" fill="none" stroke="#8e9faf" stroke-width="2"/>
+<rect x="1105" y="2343" width="218.0" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1112" y="2362.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">ID сохранённой версии</text>
+<polyline points="2000,2403 1100,2403" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="1114.0,2409.0 1100,2403 1114.0,2397.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="2433" width="322.625" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="2452.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">SUCCEEDED; ссылка на результат</text>
+<polyline points="1100,2493 800,2493" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="814.0,2499.0 800,2493 814.0,2487.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="93,2580 2147,2580" fill="none" stroke="#8495a5" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="111" y="2531" width="375.3541666666667" height="34.35" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="118" y="2552.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">ошибка / срок / устаревшая попытка</text>
+<rect x="805" y="2613" width="386.6041666666667" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="2632.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Повтор в пределах политики либо FAILED</text>
+<polyline points="1100,2673 800,2673" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="814.0,2679.0 800,2673 814.0,2667.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="93,1510 93,2750 2147,2750 2147,1510" fill="none" stroke="#8e9faf" stroke-width="2"/>
+<polyline points="65,790 65,2840 2175,2840 2175,790" fill="none" stroke="#8e9faf" stroke-width="2"/>
+<rect x="75" y="2887" width="2090" height="70" rx="5" fill="#fff1d9" stroke="#c9a466" stroke-width="2"/>
+<text x="95" y="2917.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">Потерянный ответ записи: повтор с jobId возвращает ту же версию; повтор LLM после сбоя возможен.</text>
+</svg>

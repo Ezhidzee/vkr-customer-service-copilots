@@ -1,0 +1,92 @@
+erDiagram
+    client {
+        string client_id PK
+    }
+    client_session {
+        string session_id PK
+        string client_id FK
+        string last_contact_at
+        string expires_at
+    }
+    communication {
+        string communication_id PK
+        string session_id FK
+        string channel
+        string operator_id
+        string started_at
+        string received_at
+    }
+    external_identity {
+        string communication_id FK
+        string namespace
+        string external_id
+    }
+    %% UNIQUE external_identity (namespace + external_id)
+    inbound_event {
+        string event_pk PK
+        string communication_id FK
+        string source
+        string event_id
+        string visit_id
+        string context_id
+        string occurred_at
+        string received_at
+        string trace_id
+    }
+    %% UNIQUE inbound_event (source + event_id)
+    generation_job {
+        string job_id PK
+        string event_pk FK
+        string result_type
+        string config_revision
+        string schema_version
+        string prompt_version
+        string revision_order
+        string status
+        string lease_token
+        string deadline
+        string accepted_attempt_id
+        string candidate
+    }
+    %% UNIQUE generation_job (event_pk + result_type)
+    generation_attempt {
+        string attempt_id PK
+        string job_id FK
+        string attempt_no
+        string lease_token
+        string status
+        string error_code
+    }
+    input_snapshot {
+        string snapshot_id PK
+        string job_id FK
+        string input_hash
+        string policy
+        string completeness
+        string fixed_at
+    }
+    snapshot_item {
+        string item_id PK
+        string snapshot_id FK
+        string communication_id FK
+        string status
+        string omission_reason
+    }
+    snapshot_phrase {
+        string phrase_id PK
+        string item_id FK
+        string speaker
+        string occurred_at
+        string text
+        string sequence_no
+    }
+    client ||--o{ client_session : "связь"
+    client_session ||--o{ communication : "связь"
+    communication ||--o{ external_identity : "связь"
+    communication ||--o{ inbound_event : "связь"
+    communication ||--o{ snapshot_item : "связь"
+    inbound_event ||--o{ generation_job : "связь"
+    generation_job ||--o{ generation_attempt : "связь"
+    generation_job ||--o| input_snapshot : "связь"
+    input_snapshot ||--o{ snapshot_item : "связь"
+    snapshot_item ||--o{ snapshot_phrase : "связь"

@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2250" height="3600" viewBox="0 0 2250 3600">
+<rect width="100%" height="100%" fill="white"/>
+<text x="50" y="63.56" font-family="Arial,DejaVu Sans,sans-serif" font-size="34" font-weight="700" fill="#18324c">M3 · Запуск БР на блоке процедуры</text>
+<text x="50" y="102.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="400" fill="#52677b">UML sequence · сплошная — сообщение; пунктир — ответ; открытая сплошная — асинхронное событие</text>
+<rect x="70" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="140.33333333333334" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Процедура</text>
+<polyline points="200,235 200,3550" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="370" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="445.6666666666667" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Приёмник</text>
+<polyline points="500,235 500,3550" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="670" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="730.3333333333334" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Оркестратор</text>
+<polyline points="800,235 800,3550" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="970" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="1024.0052083333333" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">БД обработки</text>
+<polyline points="1100,235 1100,3550" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="1270" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="1304.671875" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Источники текста</text>
+<polyline points="1400,235 1400,3550" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="1570" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="1608.3333333333333" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Шлюз генерации</text>
+<polyline points="1700,235 1700,3550" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="1870" y="145" width="260" height="90" rx="5" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="1896.3333333333333" y="184.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Сервис контекстов</text>
+<polyline points="2000,235 2000,3550" fill="none" stroke="#8b9aaa" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="205" y="273" width="399.3229166666667" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="212" y="292.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Событие: eventId, visitId, процедура, blockId</text>
+<polyline points="200,333 500,333" fill="none" stroke="#18324c" stroke-width="2"/>
+<polyline points="486.0,327.0 500,333 486.0,339.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="505" y="363" width="394.6770833333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="512" y="382.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">INSERT inbox; уникальный (source, eventId)</text>
+<polyline points="500,423 1100,423" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1086.0,417.0 1100,423 1086.0,429.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="505" y="453" width="249.96875" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="512" y="472.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">COMMIT: событие принято</text>
+<polyline points="1100,513 500,513" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="514.0,519.0 500,513 514.0,507.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="205" y="543" width="224.65625" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="212" y="562.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Подтверждение приёма</text>
+<polyline points="500,603 200,603" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="214.0,609.0 200,603 214.0,597.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="633" width="395.9895833333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="652.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Выбрать событие и ревизию конфигурации</text>
+<polyline points="800,693 1100,693" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1086.0,687.0 1100,693 1086.0,699.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="808" y="727" width="281.3125" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="815" y="746.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Выбрать включённые типы БР</text>
+<polyline points="800,777 890,777 890,807 800,807" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="814.0,813.0 800,807 814.0,801.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="65" y="810" width="2110" height="70" rx="0" fill="#f6f8fb" stroke="#8e9faf" stroke-width="2"/>
+<text x="85" y="843.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">par  выбранный БР; диспетчер допускает не более P активных заданий</text>
+<rect x="805" y="903" width="362.6354166666667" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="922.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Получить / создать логическое задание</text>
+<polyline points="800,963 1100,963" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1086.0,957.0 1100,963 1086.0,969.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="993" width="438.6666666666667" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="1012.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Проверить ID КО, клиента и условия активности</text>
+<polyline points="800,1053 2000,1053" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1986.0,1047.0 2000,1053 1986.0,1059.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="1083" width="373.3020833333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="1102.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Условия КО выполнены / причина отказа</text>
+<polyline points="2000,1143 800,1143" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="814.0,1149.0 800,1143 814.0,1137.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="93" y="1170" width="2054" height="70" rx="0" fill="#f6f8fb" stroke="#8e9faf" stroke-width="2"/>
+<text x="113" y="1203.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">alt  условия выполнены и есть обязательные данные оператора</text>
+<rect x="805" y="1263" width="389.3125" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="1282.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Получить выбранные звонки / текущий чат</text>
+<polyline points="800,1323 1400,1323" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1386.0,1317.0 1400,1323 1386.0,1329.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="1353" width="389.2916666666667" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="1372.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Реплики, роли, время, статусы источников</text>
+<polyline points="1400,1413 800,1413" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="814.0,1419.0 800,1413 814.0,1407.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="121" y="1440" width="1998" height="70" rx="0" fill="#f6f8fb" stroke="#8e9faf" stroke-width="2"/>
+<text x="141" y="1473.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">alt  текст доступен и политика допускает его полноту</text>
+<rect x="805" y="1533" width="398.6458333333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="1552.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Зафиксировать снимок, схему и параметры</text>
+<polyline points="800,1593 1100,1593" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1086.0,1587.0 1100,1593 1086.0,1599.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="1623" width="371.3020833333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="1642.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Снимок, модель, точная версия промпта</text>
+<polyline points="800,1683 1700,1683" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1686.0,1677.0 1700,1683 1686.0,1689.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="1713" width="382.6354166666667" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="1732.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Ответ и метаданные; шаблон из Langfuse</text>
+<polyline points="1700,1773 800,1773" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="814.0,1779.0 800,1773 814.0,1767.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="808" y="1807" width="363.3125" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="815" y="1826.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Проверить один непустой JSON-объект</text>
+<polyline points="800,1857 890,1857 890,1887 800,1887" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="814.0,1893.0 800,1887 814.0,1881.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="149" y="1890" width="1942" height="70" rx="0" fill="#f6f8fb" stroke="#8e9faf" stroke-width="2"/>
+<text x="169" y="1923.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">alt  объект допустим</text>
+<rect x="805" y="1983" width="468.6458333333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="2002.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Принять кандидат с lease_token; READY_TO_SAVE</text>
+<polyline points="800,2043 1100,2043" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1086.0,2037.0 1100,2043 1086.0,2049.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="2073" width="345.3333333333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="2092.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">jobId, схема, значения, коммуникации</text>
+<polyline points="800,2133 2000,2133" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1986.0,2127.0 2000,2133 1986.0,2139.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="2163" width="420.6770833333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="2182.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Схема проверена; версия сохранена / ошибка</text>
+<polyline points="2000,2223 800,2223" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="814.0,2229.0 800,2223 814.0,2217.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<rect x="805" y="2253" width="257.98958333333337" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="2272.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Зафиксировать итог записи</text>
+<polyline points="800,2313 1100,2313" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1086.0,2307.0 1100,2313 1086.0,2319.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="149,2400 2091,2400" fill="none" stroke="#8495a5" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="167" y="2351" width="228.65625" height="34.35" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="174" y="2372.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">некорректный объект</text>
+<rect x="805" y="2433" width="434.5416666666667" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="2452.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">FAILED_VALIDATION; результат не записывать</text>
+<polyline points="800,2493 1100,2493" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1086.0,2487.0 1100,2493 1086.0,2499.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="149,1960 149,2570 2091,2570 2091,1960" fill="none" stroke="#8e9faf" stroke-width="2"/>
+<polyline points="121,2670 2119,2670" fill="none" stroke="#8495a5" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="139" y="2621" width="386.6354166666667" height="34.35" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="146" y="2642.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">пустой / недопустимо неполный вход</text>
+<rect x="805" y="2703" width="337.3020833333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="2722.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">SKIPPED / FAILED и точная причина</text>
+<polyline points="800,2763 1100,2763" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1086.0,2757.0 1100,2763 1086.0,2769.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="121,1510 121,2840 2119,2840 2119,1510" fill="none" stroke="#8e9faf" stroke-width="2"/>
+<polyline points="93,2940 2147,2940" fill="none" stroke="#8495a5" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="111" y="2891" width="244.65625" height="34.35" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="118" y="2912.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">условия не выполнены</text>
+<rect x="805" y="2973" width="369.9895833333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="812" y="2992.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">SKIPPED: КО / оператор / конфигурация</text>
+<polyline points="800,3033 1100,3033" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1086.0,3027.0 1100,3033 1086.0,3039.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="93,1240 93,3110 2147,3110 2147,1240" fill="none" stroke="#8e9faf" stroke-width="2"/>
+<polyline points="65,3210 2175,3210" fill="none" stroke="#8495a5" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="83" y="3161" width="274.65625" height="34.35" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="90" y="3182.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">другой выбранный тип БР</text>
+<rect x="808" y="3247" width="371.3125" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="815" y="3266.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Независимое выполнение с другим jobId</text>
+<polyline points="800,3297 890,3297 890,3327 800,3327" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="814.0,3333.0 800,3327 814.0,3321.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="65,880 65,3380 2175,3380 2175,880" fill="none" stroke="#8e9faf" stroke-width="2"/>
+<rect x="75" y="3427" width="2090" height="70" rx="5" fill="#fff1d9" stroke="#c9a466" stroke-width="2"/>
+<text x="95" y="3457.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">Каждый БР имеет отдельный статус; ошибка одного типа не отменяет успешно сохранённые результаты.</text>
+</svg>

@@ -1,0 +1,30 @@
+@startuml
+title M2 · Контейнеры проектируемого решения
+skinparam componentStyle rectangle
+rectangle "Система обработки коммуникаций" {
+rectangle "Приёмник событий\n[Java/Kotlin; стабильные ID]" as ingress <<Container>> #d3e6fb
+rectangle "Оркестратор\n[Java/Kotlin; снимки и worker]" as runner <<Container>> #d3e6fb
+rectangle "Конфигурации\n[Версии; триггеры; политики]" as config <<Container>> #d3e6fb
+rectangle "Состояние обработки\n[PostgreSQL: inbox, job, snapshot]" as runtime <<Database>> #fff0bc
+rectangle "Шлюз генерации\n[REST; сборка запроса модели]" as gateway <<Container>> #d3e6fb
+rectangle "Промпты\n[Langfuse: шаблоны и версии]" as prompts <<Container>> #d3e6fb
+rectangle "Сервис контекстов\n[REST; КО, БР, версии, доступ]" as results <<Container>> #d3e6fb
+rectangle "Контексты и БР\n[PostgreSQL: схемы, EAV, история]" as resultdb <<Database>> #fff0bc
+}
+rectangle "Приложение оператора\n[WebSocket / REST]" as ui <<External system>> #e2e2e2
+rectangle "Брокер событий\n[Kafka: события коммуникации]" as kafka <<External system>> #e2e2e2
+rectangle "Источники текста\n[Звонки / текущий чат; REST]" as sources <<External system>> #e2e2e2
+rectangle "LLM-шлюз и модель\n[REST: генерация]" as llm <<External system>> #e2e2e2
+ui --> ingress : WebSocket: событие
+kafka --> ingress : Kafka
+ingress --> runtime : SQL: inbox до ACK
+runner --> runtime : SQL: задания
+config --> runner : Версия конфига
+runner --> gateway : REST: снимок
+gateway --> prompts : API: шаблон
+gateway --> llm : REST
+runner --> sources : REST: диалог
+runner --> results : REST: контекст / запись
+results --> resultdb : SQL
+ui --> results : REST: чтение
+@enduml

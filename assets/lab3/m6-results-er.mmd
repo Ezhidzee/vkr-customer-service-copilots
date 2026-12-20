@@ -1,0 +1,72 @@
+erDiagram
+    request_context {
+        string context_id PK
+        string client_id
+        string state
+    }
+    context_communication {
+        string context_id FK
+        string communication_id FK
+    }
+    %% UNIQUE context_communication (context_id + communication_id)
+    result_series {
+        string series_id PK
+        string context_id FK
+        string result_type
+        string next_revision_order
+    }
+    %% UNIQUE result_series (context_id + result_type)
+    result_schema {
+        string schema_version_id PK
+        string result_type
+        string version
+    }
+    %% UNIQUE result_schema (result_type + version)
+    schema_attribute {
+        string attribute_id PK
+        string schema_version_id FK
+        string name
+        string type
+        boolean required
+        boolean multiple
+        boolean secured
+    }
+    business_result {
+        string result_id PK
+        string series_id FK
+        string schema_version_id FK
+        string job_id FK
+        string revision_order
+        boolean current
+        string snapshot_id
+        string model
+        string prompt
+        string completeness
+    }
+    result_value {
+        string result_id FK
+        string attribute_id FK
+        string position
+        string typed_value
+    }
+    %% UNIQUE result_value (result + attr + pos)
+    result_communication {
+        string result_id FK
+        string communication_id FK
+    }
+    %% UNIQUE result_communication (result + communication)
+    result_evidence {
+        string result_id FK
+        string attribute_id FK
+        string phrase_id FK
+        string value_position
+    }
+    request_context ||--o{ result_series : "связь"
+    request_context ||--o{ context_communication : "связь"
+    result_series ||--o{ business_result : "связь"
+    result_schema ||--o{ schema_attribute : "связь"
+    result_schema ||--o{ business_result : "связь"
+    schema_attribute ||--o{ result_value : "связь"
+    business_result ||--o{ result_value : "связь"
+    business_result ||--|{ result_communication : "связь"
+    business_result ||--o{ result_evidence : "связь"

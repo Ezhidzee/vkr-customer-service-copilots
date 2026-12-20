@@ -1,0 +1,46 @@
+@startuml
+title M3 · Запуск БР на блоке процедуры
+participant "Процедура" as ui
+participant "Приёмник" as inbox
+participant "Оркестратор" as runner
+participant "БД обработки" as db
+participant "Источники текста" as text
+participant "Шлюз генерации" as gen
+participant "Сервис контекстов" as store
+ui ->> inbox : Событие: eventId, visitId, процедура, blockId
+inbox -> db : INSERT inbox; уникальный (source, eventId)
+db --> inbox : COMMIT: событие принято
+inbox --> ui : Подтверждение приёма
+runner -> db : Выбрать событие и ревизию конфигурации
+runner -> runner : Выбрать включённые типы БР
+par выбранный БР; диспетчер допускает не более P активных заданий
+runner -> db : Получить / создать логическое задание
+runner -> store : Проверить ID КО, клиента и условия активности
+store --> runner : Условия КО выполнены / причина отказа
+alt условия выполнены и есть обязательные данные оператора
+runner -> text : Получить выбранные звонки / текущий чат
+text --> runner : Реплики, роли, время, статусы источников
+alt текст доступен и политика допускает его полноту
+runner -> db : Зафиксировать снимок, схему и параметры
+runner -> gen : Снимок, модель, точная версия промпта
+gen --> runner : Ответ и метаданные; шаблон из Langfuse
+runner -> runner : Проверить один непустой JSON-объект
+alt объект допустим
+runner -> db : Принять кандидат с lease_token; READY_TO_SAVE
+runner -> store : jobId, схема, значения, коммуникации
+store --> runner : Схема проверена; версия сохранена / ошибка
+runner -> db : Зафиксировать итог записи
+else некорректный объект
+runner -> db : FAILED_VALIDATION; результат не записывать
+end
+else пустой / недопустимо неполный вход
+runner -> db : SKIPPED / FAILED и точная причина
+end
+else условия не выполнены
+runner -> db : SKIPPED: КО / оператор / конфигурация
+end
+else другой выбранный тип БР
+runner -> runner : Независимое выполнение с другим jobId
+end
+note over ui,store : Каждый БР имеет отдельный статус; ошибка одного типа не отменяет успешно сохранённые результаты.
+@enduml

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2250" height="1650" viewBox="0 0 2250 1650">
+<rect width="100%" height="100%" fill="white"/>
+<text x="50" y="63.56" font-family="Arial,DejaVu Sans,sans-serif" font-size="34" font-weight="700" fill="#18324c">M2 · Контейнеры проектируемого решения</text>
+<text x="50" y="102.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="400" fill="#52677b">C4 · стрелки подписаны протоколом; PostgreSQL разделён на логические схемы</text>
+<rect x="490" y="335" width="1260" height="1230" rx="15" fill="#fafcff" stroke="#8495a5" stroke-width="2"/>
+<text x="510" y="373.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Система обработки коммуникаций</text>
+<polyline points="980,215 720,215 720,430" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="726.0,416.0 720,430 714.0,416.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="390,510 550,510" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="536.0,504.0 550,510 536.0,516.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="710,610 710,870" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="716.0,856.0 710,870 704.0,856.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="1050,610 1050,755 820,755 820,870" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="826.0,856.0 820,870 814.0,856.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="1390,520 1320,520" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="1334.0,526.0 1320,520 1334.0,514.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="1150,610 1150,870" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="1156.0,856.0 1150,870 1144.0,856.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="1320,960 1390,960" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="1376.0,954.0 1390,960 1376.0,966.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="1320,1020 1350,1020 1350,1170 1750,1170 1750,960 1810,960" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="1796.0,954.0 1810,960 1796.0,966.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="980,570 930,570 930,1130 220,1130 220,1210" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="226.0,1196.0 220,1210 214.0,1196.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="1320,590 1368,590 1368,1240 1150,1240 1150,1280" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="1156.0,1266.0 1150,1280 1144.0,1266.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="1320,1370 1390,1370" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="1376.0,1364.0 1390,1370 1376.0,1376.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="1320,215 1730,215 1730,1530 950,1530 950,1370 980,1370" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="966.0,1364.0 980,1370 966.0,1376.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<rect x="980" y="135" width="340" height="160" rx="14" fill="#e2e2e2" stroke="#18324c" stroke-width="2.5"/>
+<text x="1075.0" y="166.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«External system»</text>
+<text x="1009.0" y="203.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Приложение оператора</text>
+<text x="1068.6666666666667" y="240.36" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">WebSocket / REST</text>
+<rect x="40" y="430" width="350" height="170" rx="14" fill="#e2e2e2" stroke="#18324c" stroke-width="2.5"/>
+<text x="140.0" y="461.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«External system»</text>
+<text x="116.0" y="498.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Брокер событий</text>
+<text x="83.66145833333334" y="535.36" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Kafka: события коммуникации</text>
+<rect x="40" y="1210" width="350" height="190" rx="14" fill="#e2e2e2" stroke="#18324c" stroke-width="2.5"/>
+<text x="140.0" y="1241.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«External system»</text>
+<text x="110.00520833333333" y="1278.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Источники текста</text>
+<text x="92.33854166666667" y="1315.3600000000001" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Звонки / текущий чат; REST</text>
+<rect x="1810" y="870" width="350" height="170" rx="14" fill="#e2e2e2" stroke="#18324c" stroke-width="2.5"/>
+<text x="1910.0" y="901.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«External system»</text>
+<text x="1862.6666666666667" y="938.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">LLM-шлюз и модель</text>
+<text x="1909.3541666666667" y="975.36" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">REST: генерация</text>
+<rect x="550" y="430" width="340" height="180" rx="14" fill="#d3e6fb" stroke="#18324c" stroke-width="2.5"/>
+<text x="670.6666666666666" y="461.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«Container»</text>
+<text x="604.6666666666666" y="498.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Приёмник событий</text>
+<text x="604.0" y="535.36" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Java/Kotlin; стабильные ID</text>
+<rect x="980" y="430" width="340" height="180" rx="14" fill="#d3e6fb" stroke="#18324c" stroke-width="2.5"/>
+<text x="1100.6666666666667" y="461.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«Container»</text>
+<text x="1073.3333333333333" y="498.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Оркестратор</text>
+<text x="1029.0" y="535.36" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Java/Kotlin; снимки и worker</text>
+<rect x="1390" y="430" width="300" height="180" rx="14" fill="#d3e6fb" stroke="#18324c" stroke-width="2.5"/>
+<text x="1490.6666666666667" y="461.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«Container»</text>
+<text x="1452.3333333333333" y="498.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Конфигурации</text>
+<text x="1418.0104166666667" y="535.36" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Версии; триггеры; политики</text>
+<rect x="550" y="870" width="340" height="180" rx="14" fill="#fff0bc" stroke="#18324c" stroke-width="2.5"/>
+<text x="671.0" y="901.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«Database»</text>
+<text x="589.671875" y="938.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Состояние обработки</text>
+<text x="578.3333333333334" y="975.36" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">PostgreSQL: inbox, job, snapshot</text>
+<rect x="980" y="870" width="340" height="180" rx="14" fill="#d3e6fb" stroke="#18324c" stroke-width="2.5"/>
+<text x="1100.6666666666667" y="901.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«Container»</text>
+<text x="1049.0" y="938.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Шлюз генерации</text>
+<text x="1016.0208333333334" y="975.36" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">REST; сборка запроса модели</text>
+<rect x="1390" y="870" width="300" height="180" rx="14" fill="#d3e6fb" stroke="#18324c" stroke-width="2.5"/>
+<text x="1490.6666666666667" y="901.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«Container»</text>
+<text x="1484.0" y="938.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Промпты</text>
+<text x="1413.3385416666667" y="975.36" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Langfuse: шаблоны и версии</text>
+<rect x="980" y="1280" width="340" height="180" rx="14" fill="#d3e6fb" stroke="#18324c" stroke-width="2.5"/>
+<text x="1100.6666666666667" y="1311.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«Container»</text>
+<text x="1036.0" y="1348.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Сервис контекстов</text>
+<text x="1018.375" y="1385.3600000000001" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">REST; КО, БР, версии, доступ</text>
+<rect x="1390" y="1280" width="300" height="180" rx="14" fill="#fff0bc" stroke="#18324c" stroke-width="2.5"/>
+<text x="1491.0" y="1311.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«Database»</text>
+<text x="1445.6666666666667" y="1348.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Контексты и БР</text>
+<text x="1428.359375" y="1385.3600000000001" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">PostgreSQL: схемы, EAV,</text>
+<text x="1504.6666666666667" y="1411.0100000000002" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">история</text>
+<rect x="723" y="321" width="195.33333333333334" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="730" y="340.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">WebSocket: событие</text>
+<rect x="398" y="464" width="62.666666666666664" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="405" y="483.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Kafka</text>
+<rect x="718" y="696" width="178.64583333333334" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="725" y="715.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">SQL: inbox до ACK</text>
+<rect x="823" y="781" width="134.0" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="830" y="800.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">SQL: задания</text>
+<rect x="1318" y="651" width="155.32291666666666" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1325" y="670.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Версия конфига</text>
+<rect x="1158" y="706" width="135.96875" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1165" y="725.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">REST: снимок</text>
+<rect x="1315" y="1106" width="122.65625" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1322" y="1125.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">API: шаблон</text>
+<rect x="1528" y="1181" width="64.0" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1535" y="1200.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">REST</text>
+<rect x="453" y="1136" width="134.63541666666669" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="460" y="1155.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">REST: диалог</text>
+<rect x="1153" y="1246" width="223.96875" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1160" y="1265.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">REST: контекст / запись</text>
+<rect x="1318" y="1476" width="52.0" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1325" y="1495.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">SQL</text>
+<rect x="1743" y="1476" width="135.30208333333331" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1750" y="1495.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">REST: чтение</text>
+<rect x="50" y="1568" width="30" height="30" rx="3" fill="#d3e6fb" stroke="#18324c" stroke-width="2"/>
+<text x="93" y="1587.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">Приложение / сервис системы</text>
+<rect x="434.0" y="1568" width="30" height="30" rx="3" fill="#fff0bc" stroke="#18324c" stroke-width="2"/>
+<text x="477.0" y="1587.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">Хранилище данных</text>
+<rect x="718.0" y="1568" width="30" height="30" rx="3" fill="#e2e2e2" stroke="#18324c" stroke-width="2"/>
+<text x="761.0" y="1587.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">Внешние системы</text>
+</svg>
