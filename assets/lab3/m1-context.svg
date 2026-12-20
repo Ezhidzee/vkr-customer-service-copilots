@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2250" height="1650" viewBox="0 0 2250 1650">
+<rect width="100%" height="100%" fill="white"/>
+<text x="50" y="63.56" font-family="Arial,DejaVu Sans,sans-serif" font-size="34" font-weight="700" fill="#18324c">M1 · Контекст системы</text>
+<text x="50" y="102.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="400" fill="#52677b">C4 · пользователи, система и внешние зависимости</text>
+<polyline points="450,260 820,260" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="806.0,254.0 820,260 806.0,266.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="1650,270 1460,270 1460,460 1190,460 1190,570" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="1196.0,556.0 1190,570 1184.0,556.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="1050,360 1050,570" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="1056.0,556.0 1050,570 1044.0,556.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="500,700 820,700" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="806.0,694.0 820,700 806.0,706.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="820,770 650,770 650,1200 500,1200" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="514.0,1206.0 500,1200 514.0,1194.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<polyline points="1050,820 1050,1100" fill="none" stroke="#4a6781" stroke-width="2"/>
+<polygon points="1056.0,1086.0 1050,1100 1044.0,1086.0" fill="#4a6781" stroke="#4a6781" stroke-width="2"/>
+<rect x="70" y="170" width="380" height="190" rx="14" fill="#e2e2e2" stroke="#18324c" stroke-width="2.5"/>
+<text x="221.33333333333334" y="201.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«Person»</text>
+<text x="202.0" y="238.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Оператор</text>
+<text x="91.68229166666666" y="275.35999999999996" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Ведёт разговор и проверяет черновик</text>
+<rect x="820" y="170" width="470" height="190" rx="14" fill="#e2e2e2" stroke="#18324c" stroke-width="2.5"/>
+<text x="980.0" y="201.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«External system»</text>
+<text x="893.3333333333334" y="238.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Операторское приложение</text>
+<text x="934.0" y="275.35999999999996" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Коммуникация и процедура</text>
+<rect x="1650" y="170" width="480" height="190" rx="14" fill="#e2e2e2" stroke="#18324c" stroke-width="2.5"/>
+<text x="1851.3333333333333" y="201.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«Person»</text>
+<text x="1730.3333333333333" y="238.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Аналитик / администратор</text>
+<text x="1758.6822916666667" y="275.35999999999996" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Определяет схемы и правила</text>
+<rect x="70" y="600" width="430" height="210" rx="14" fill="#e2e2e2" stroke="#18324c" stroke-width="2.5"/>
+<text x="210.0" y="631.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«External system»</text>
+<text x="130.671875" y="668.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Источники коммуникаций</text>
+<text x="176.01041666666669" y="705.36" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Транскрипции и события</text>
+<rect x="820" y="570" width="470" height="250" rx="14" fill="#ccebd6" stroke="#18324c" stroke-width="2.5"/>
+<text x="1014.6666666666666" y="601.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«System»</text>
+<text x="847.3385416666666" y="638.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Система обработки коммуникаций</text>
+<text x="952.6666666666666" y="675.36" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">События, БР и история</text>
+<text x="943.0" y="701.01" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Контекст обращения (КО)</text>
+<rect x="70" y="1100" width="430" height="210" rx="14" fill="#e2e2e2" stroke="#18324c" stroke-width="2.5"/>
+<text x="210.0" y="1131.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«External system»</text>
+<text x="100.33333333333334" y="1168.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Разрешённый сервис моделей</text>
+<text x="196.34375" y="1205.3600000000001" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">LLM-шлюз и модель</text>
+<rect x="820" y="1100" width="470" height="210" rx="14" fill="#e2e2e2" stroke="#18324c" stroke-width="2.5"/>
+<text x="980.0" y="1131.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">«External system»</text>
+<text x="898.359375" y="1168.16" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#18324c">Потребители результатов</text>
+<text x="940.015625" y="1205.3600000000001" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Процедуры и API-клиенты</text>
+<rect x="493" y="218" width="153.29166666666666" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="500" y="237.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Работает через</text>
+<rect x="1461" y="381" width="127.98958333333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1468" y="400.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Настраивает</text>
+<rect x="1055" y="434" width="198.66666666666666" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1062" y="453.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">События / черновики</text>
+<rect x="538" y="651" width="158.0" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="545" y="670.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">События и текст</text>
+<rect x="518" y="971" width="173.32291666666666" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="525" y="990.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Запрос генерации</text>
+<rect x="1063" y="937" width="215.96875" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1070" y="956.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Предоставляет версии</text>
+<rect x="50" y="1568" width="30" height="30" rx="3" fill="#ccebd6" stroke="#18324c" stroke-width="2"/>
+<text x="93" y="1587.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">Проектируемая система</text>
+<rect x="377.33333333333337" y="1568" width="30" height="30" rx="3" fill="#e2e2e2" stroke="#18324c" stroke-width="2"/>
+<text x="420.33333333333337" y="1587.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">Пользователи и внешние системы</text>
+</svg>

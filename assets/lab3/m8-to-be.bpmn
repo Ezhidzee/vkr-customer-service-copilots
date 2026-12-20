@@ -1,0 +1,292 @@
+<?xml version='1.0' encoding='utf-8'?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="m8_to_be_definitions" targetNamespace="https://example.org/thesis/design">
+  <bpmn:process id="bankProcess" isExecutable="false">
+    <bpmn:laneSet id="bankLanes">
+      <bpmn:lane id="lane0" name="Оператор">
+        <bpmn:flowNodeRef>start</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>talk</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>broken</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>fork</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>repeat</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>review</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>enough</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>ask</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>confirm</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>done</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="lane1" name="Система">
+        <bpmn:flowNodeRef>collect</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>read</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>queue</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>generate</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>saved</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>bgSuccess</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>bgFailed</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="start" name="Начало звонка">
+      <bpmn:outgoing>t1</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="startMessage" />
+    </bpmn:startEvent>
+    <bpmn:serviceTask id="collect" name="Инициировать сбор транскрипции">
+      <bpmn:incoming>t1</bpmn:incoming>
+      <bpmn:outgoing>t2</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:userTask id="talk" name="Выяснить обстоятельства">
+      <bpmn:incoming>t2</bpmn:incoming>
+      <bpmn:outgoing>t3</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:intermediateCatchEvent id="broken" name="Обрыв / конец коммуникации">
+      <bpmn:incoming>t3</bpmn:incoming>
+      <bpmn:outgoing>t4</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="brokenMessage" />
+    </bpmn:intermediateCatchEvent>
+    <bpmn:parallelGateway id="fork" name="Две независимые ветки" gatewayDirection="Diverging">
+      <bpmn:incoming>t4</bpmn:incoming>
+      <bpmn:outgoing>t5</bpmn:outgoing>
+      <bpmn:outgoing>t13</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:intermediateCatchEvent id="repeat" name="Повторное обращение">
+      <bpmn:incoming>t5</bpmn:incoming>
+      <bpmn:outgoing>t6</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="repeatMessage" />
+    </bpmn:intermediateCatchEvent>
+    <bpmn:serviceTask id="read" name="Получить черновик и источники">
+      <bpmn:incoming>t6</bpmn:incoming>
+      <bpmn:outgoing>t7</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:userTask id="review" name="Проверить черновик">
+      <bpmn:incoming>t7</bpmn:incoming>
+      <bpmn:outgoing>t8</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:exclusiveGateway id="enough" name="Сведений достаточно?" gatewayDirection="Diverging" default="t10">
+      <bpmn:incoming>t8</bpmn:incoming>
+      <bpmn:outgoing>t9</bpmn:outgoing>
+      <bpmn:outgoing>t10</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:userTask id="ask" name="Уточнить недостающее">
+      <bpmn:incoming>t10</bpmn:incoming>
+      <bpmn:outgoing>t11</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:userTask id="confirm" name="Заполнить и подтвердить">
+      <bpmn:incoming>t9</bpmn:incoming>
+      <bpmn:incoming>t11</bpmn:incoming>
+      <bpmn:outgoing>t12</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:endEvent id="done" name="Процедура продолжена">
+      <bpmn:incoming>t12</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:serviceTask id="queue" name="Поставить БР в устойчивую очередь">
+      <bpmn:incoming>t13</bpmn:incoming>
+      <bpmn:outgoing>t14</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:subProcess id="generate" name="Сформировать и сохранить результат">
+      <bpmn:incoming>t14</bpmn:incoming>
+      <bpmn:outgoing>t15</bpmn:outgoing>
+    </bpmn:subProcess>
+    <bpmn:exclusiveGateway id="saved" name="Черновик сохранён?" gatewayDirection="Diverging" default="t17">
+      <bpmn:incoming>t15</bpmn:incoming>
+      <bpmn:outgoing>t16</bpmn:outgoing>
+      <bpmn:outgoing>t17</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:endEvent id="bgSuccess" name="Доступен потребителю">
+      <bpmn:incoming>t16</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:endEvent id="bgFailed" name="Без черновика: причина сохранена">
+      <bpmn:incoming>t17</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="t1" sourceRef="start" targetRef="collect" name="" />
+    <bpmn:sequenceFlow id="t2" sourceRef="collect" targetRef="talk" name="" />
+    <bpmn:sequenceFlow id="t3" sourceRef="talk" targetRef="broken" name="" />
+    <bpmn:sequenceFlow id="t4" sourceRef="broken" targetRef="fork" name="" />
+    <bpmn:sequenceFlow id="t5" sourceRef="fork" targetRef="repeat" name="" />
+    <bpmn:sequenceFlow id="t6" sourceRef="repeat" targetRef="read" name="" />
+    <bpmn:sequenceFlow id="t7" sourceRef="read" targetRef="review" name="" />
+    <bpmn:sequenceFlow id="t8" sourceRef="review" targetRef="enough" name="" />
+    <bpmn:sequenceFlow id="t9" sourceRef="enough" targetRef="confirm" name="Да">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">requiredFactsAvailable</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="t10" sourceRef="enough" targetRef="ask" name="Нет" />
+    <bpmn:sequenceFlow id="t11" sourceRef="ask" targetRef="confirm" name="" />
+    <bpmn:sequenceFlow id="t12" sourceRef="confirm" targetRef="done" name="" />
+    <bpmn:sequenceFlow id="t13" sourceRef="fork" targetRef="queue" name="Фоном" />
+    <bpmn:sequenceFlow id="t14" sourceRef="queue" targetRef="generate" name="" />
+    <bpmn:sequenceFlow id="t15" sourceRef="generate" targetRef="saved" name="" />
+    <bpmn:sequenceFlow id="t16" sourceRef="saved" targetRef="bgSuccess" name="Да">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">draftSaved</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="t17" sourceRef="saved" targetRef="bgFailed" name="Нет" />
+  </bpmn:process>
+  <bpmn:collaboration id="collaboration">
+    <bpmn:participant id="customer" name="Клиент" />
+    <bpmn:participant id="bank" name="Обслуживание клиентской ситуации" processRef="bankProcess" />
+    <bpmn:messageFlow id="message0" sourceRef="customer" targetRef="start" name="Начало" />
+    <bpmn:messageFlow id="message1" sourceRef="customer" targetRef="broken" name="Обрыв связи" />
+    <bpmn:messageFlow id="message2" sourceRef="customer" targetRef="repeat" name="Новый звонок" />
+  </bpmn:collaboration>
+  <bpmndi:BPMNDiagram id="diagram">
+    <bpmndi:BPMNPlane id="plane" bpmnElement="collaboration">
+      <bpmndi:BPMNShape id="customerShape" bpmnElement="customer" isHorizontal="true">
+        <dc:Bounds x="50" y="150" width="2350" height="120" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="bankShape" bpmnElement="bank" isHorizontal="true">
+        <dc:Bounds x="50" y="340" width="2350" height="1480" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="lane0Shape" bpmnElement="lane0" isHorizontal="true">
+        <dc:Bounds x="100" y="400" width="2300" height="530" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="lane1Shape" bpmnElement="lane1" isHorizontal="true">
+        <dc:Bounds x="100" y="930" width="2300" height="890" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="startShape" bpmnElement="start">
+        <dc:Bounds x="200" y="510" width="60" height="60" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="collectShape" bpmnElement="collect">
+        <dc:Bounds x="340" y="1030" width="240" height="160" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="talkShape" bpmnElement="talk">
+        <dc:Bounds x="660" y="460" width="250" height="170" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="brokenShape" bpmnElement="broken">
+        <dc:Bounds x="1000" y="510" width="60" height="60" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="forkShape" bpmnElement="fork">
+        <dc:Bounds x="1150" y="500" width="80" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="repeatShape" bpmnElement="repeat">
+        <dc:Bounds x="1330" y="510" width="60" height="60" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="readShape" bpmnElement="read">
+        <dc:Bounds x="1440" y="1030" width="250" height="160" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="reviewShape" bpmnElement="review">
+        <dc:Bounds x="1510" y="460" width="240" height="170" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="enoughShape" bpmnElement="enough">
+        <dc:Bounds x="1840" y="500" width="80" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="askShape" bpmnElement="ask">
+        <dc:Bounds x="1760" y="730" width="270" height="140" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="confirmShape" bpmnElement="confirm">
+        <dc:Bounds x="2010" y="460" width="220" height="170" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="doneShape" bpmnElement="done">
+        <dc:Bounds x="2240" y="510" width="60" height="60" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="queueShape" bpmnElement="queue">
+        <dc:Bounds x="740" y="1390" width="260" height="160" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="generateShape" bpmnElement="generate" isExpanded="false">
+        <dc:Bounds x="1140" y="1390" width="320" height="160" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="savedShape" bpmnElement="saved">
+        <dc:Bounds x="1640" y="1430" width="80" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="bgSuccessShape" bpmnElement="bgSuccess">
+        <dc:Bounds x="1990" y="1440" width="60" height="60" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="bgFailedShape" bpmnElement="bgFailed">
+        <dc:Bounds x="1650" y="1690" width="60" height="60" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="t1Edge" bpmnElement="t1">
+        <di:waypoint x="230" y="570" />
+        <di:waypoint x="230" y="990" />
+        <di:waypoint x="460" y="990" />
+        <di:waypoint x="460" y="1030" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t2Edge" bpmnElement="t2">
+        <di:waypoint x="580" y="1110" />
+        <di:waypoint x="620" y="1110" />
+        <di:waypoint x="620" y="545" />
+        <di:waypoint x="660" y="545" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t3Edge" bpmnElement="t3">
+        <di:waypoint x="910" y="545" />
+        <di:waypoint x="1000" y="545" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t4Edge" bpmnElement="t4">
+        <di:waypoint x="1060" y="540" />
+        <di:waypoint x="1150" y="540" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t5Edge" bpmnElement="t5">
+        <di:waypoint x="1230" y="540" />
+        <di:waypoint x="1330" y="540" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t6Edge" bpmnElement="t6">
+        <di:waypoint x="1360" y="570" />
+        <di:waypoint x="1360" y="990" />
+        <di:waypoint x="1565" y="990" />
+        <di:waypoint x="1565" y="1030" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t7Edge" bpmnElement="t7">
+        <di:waypoint x="1690" y="1110" />
+        <di:waypoint x="1730" y="1110" />
+        <di:waypoint x="1730" y="680" />
+        <di:waypoint x="1630" y="680" />
+        <di:waypoint x="1630" y="630" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t8Edge" bpmnElement="t8">
+        <di:waypoint x="1750" y="545" />
+        <di:waypoint x="1840" y="545" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t9Edge" bpmnElement="t9">
+        <di:waypoint x="1920" y="540" />
+        <di:waypoint x="2010" y="540" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t10Edge" bpmnElement="t10">
+        <di:waypoint x="1880" y="580" />
+        <di:waypoint x="1880" y="730" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t11Edge" bpmnElement="t11">
+        <di:waypoint x="2030" y="800" />
+        <di:waypoint x="2120" y="800" />
+        <di:waypoint x="2120" y="630" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t12Edge" bpmnElement="t12">
+        <di:waypoint x="2230" y="545" />
+        <di:waypoint x="2240" y="545" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t13Edge" bpmnElement="t13">
+        <di:waypoint x="1190" y="580" />
+        <di:waypoint x="1190" y="1280" />
+        <di:waypoint x="870" y="1280" />
+        <di:waypoint x="870" y="1390" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t14Edge" bpmnElement="t14">
+        <di:waypoint x="1000" y="1470" />
+        <di:waypoint x="1140" y="1470" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t15Edge" bpmnElement="t15">
+        <di:waypoint x="1460" y="1470" />
+        <di:waypoint x="1640" y="1470" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t16Edge" bpmnElement="t16">
+        <di:waypoint x="1720" y="1470" />
+        <di:waypoint x="1990" y="1470" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="t17Edge" bpmnElement="t17">
+        <di:waypoint x="1680" y="1510" />
+        <di:waypoint x="1680" y="1690" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="message0Edge" bpmnElement="message0">
+        <di:waypoint x="230" y="270" />
+        <di:waypoint x="230" y="485" />
+        <di:waypoint x="230.0" y="485" />
+        <di:waypoint x="230.0" y="510" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="message1Edge" bpmnElement="message1">
+        <di:waypoint x="1030" y="270" />
+        <di:waypoint x="1030" y="485" />
+        <di:waypoint x="1030.0" y="485" />
+        <di:waypoint x="1030.0" y="510" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="message2Edge" bpmnElement="message2">
+        <di:waypoint x="1360" y="270" />
+        <di:waypoint x="1360" y="485" />
+        <di:waypoint x="1360.0" y="485" />
+        <di:waypoint x="1360.0" y="510" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

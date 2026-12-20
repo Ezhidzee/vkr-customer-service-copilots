@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1680" viewBox="0 0 2400 1680">
+<rect width="100%" height="100%" fill="white"/>
+<text x="50" y="63.56" font-family="Arial,DejaVu Sans,sans-serif" font-size="34" font-weight="700" fill="#18324c">M6 · Схемы, EAV и версии результата</text>
+<text x="50" y="102.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="400" fill="#52677b">ER · мощности min..max; PK — первичный ключ; FK — внешний; UQ — уникальный</text>
+<polyline points="490,250 720,250" fill="none" stroke="#58748d" stroke-width="2"/>
+<rect x="538" y="201" width="38.66666666666667" height="30.3" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="545" y="220.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">КО</text>
+<polyline points="270,288 270,460" fill="none" stroke="#58748d" stroke-width="2"/>
+<rect x="278" y="351" width="164.67708333333334" height="30.3" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="285" y="370.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">коммуникации КО</text>
+<polyline points="980,354 980,700" fill="none" stroke="#58748d" stroke-width="2"/>
+<rect x="988" y="506" width="72.66666666666666" height="30.3" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="995" y="525.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">версии</text>
+<polyline points="1870,255 2110,255 2110,430" fill="none" stroke="#58748d" stroke-width="2"/>
+<rect x="1888" y="276" width="91.97916666666667" height="30.3" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1895" y="295.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">атрибуты</text>
+<polyline points="1600,288 1600,560 1170,560 1170,700" fill="none" stroke="#58748d" stroke-width="2"/>
+<rect x="1313" y="511" width="129.33333333333331" height="30.3" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1320" y="530.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">схема версии</text>
+<polyline points="2140,624 2140,970" fill="none" stroke="#58748d" stroke-width="2"/>
+<rect x="2143" y="791" width="91.32291666666667" height="30.3" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="2150" y="810.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">значения</text>
+<polyline points="1250,970 1530,970 1530,1070 1940,1070" fill="none" stroke="#58748d" stroke-width="2"/>
+<rect x="1553" y="1026" width="49.979166666666664" height="30.3" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1560" y="1045.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">EAV</text>
+<polyline points="720,920 500,920" fill="none" stroke="#58748d" stroke-width="2"/>
+<rect x="513" y="871" width="98.65625" height="30.3" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="520" y="890.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">источники</text>
+<polyline points="980,993 980,1450 1450,1450" fill="none" stroke="#58748d" stroke-width="2"/>
+<rect x="993" y="1336" width="158.65625" height="30.3" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1000" y="1355.12" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#18324c">основания полей</text>
+<rect x="50" y="160" width="440" height="128" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="50" y="160" width="440" height="52" rx="0" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="66" y="192.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">request_context</text>
+<text x="66" y="244.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">PK context_id</text>
+<text x="66" y="277.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">client_id, state</text>
+<rect x="50" y="460" width="470" height="161" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="50" y="460" width="470" height="52" rx="0" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="66" y="492.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">context_communication</text>
+<text x="66" y="544.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK context_id</text>
+<text x="66" y="577.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK communication_id (M5)</text>
+<text x="66" y="610.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">UQ context_id + communication_id</text>
+<rect x="720" y="160" width="500" height="194" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="720" y="160" width="500" height="52" rx="0" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="736" y="192.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">result_series</text>
+<text x="736" y="244.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">PK series_id</text>
+<text x="736" y="277.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK context_id</text>
+<text x="736" y="310.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">UQ context_id + result_type</text>
+<text x="736" y="343.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">next_revision_order</text>
+<rect x="1460" y="160" width="410" height="128" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="1460" y="160" width="410" height="52" rx="0" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="1476" y="192.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">result_schema</text>
+<text x="1476" y="244.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">PK schema_version_id</text>
+<text x="1476" y="277.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">UQ result_type + version</text>
+<rect x="1940" y="430" width="410" height="194" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="1940" y="430" width="410" height="52" rx="0" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="1956" y="462.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">schema_attribute</text>
+<text x="1956" y="514.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">PK attribute_id</text>
+<text x="1956" y="547.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK schema_version_id</text>
+<text x="1956" y="580.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">name, type, required</text>
+<text x="1956" y="613.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">multiple, secured</text>
+<rect x="720" y="700" width="530" height="293" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="720" y="700" width="530" height="52" rx="0" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="736" y="732.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">business_result</text>
+<text x="736" y="784.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">PK result_id</text>
+<text x="736" y="817.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK series_id</text>
+<text x="736" y="850.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK schema_version_id</text>
+<text x="736" y="883.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK job_id UQ (M5)</text>
+<text x="736" y="916.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">revision_order, current</text>
+<text x="736" y="949.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">snapshot_id (M5)</text>
+<text x="736" y="982.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">model, prompt, completeness</text>
+<rect x="1940" y="970" width="410" height="194" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="1940" y="970" width="410" height="52" rx="0" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="1956" y="1002.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">result_value</text>
+<text x="1956" y="1054.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK result_id</text>
+<text x="1956" y="1087.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK attribute_id</text>
+<text x="1956" y="1120.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">position, typed_value</text>
+<text x="1956" y="1153.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">UQ result + attr + pos</text>
+<rect x="50" y="850" width="450" height="161" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="50" y="850" width="450" height="52" rx="0" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="66" y="882.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">result_communication</text>
+<text x="66" y="934.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK result_id</text>
+<text x="66" y="967.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK communication_id (M5)</text>
+<text x="66" y="1000.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">UQ result + communication</text>
+<rect x="1450" y="1370" width="550" height="194" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="1450" y="1370" width="550" height="52" rx="0" fill="#e9f2fb" stroke="#18324c" stroke-width="2"/>
+<text x="1466" y="1402.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">result_evidence</text>
+<text x="1466" y="1454.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK result_id</text>
+<text x="1466" y="1487.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK attribute_id</text>
+<text x="1466" y="1520.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">FK phrase_id (M5)</text>
+<text x="1466" y="1553.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">value_position</text>
+<rect x="495" y="216" width="25.333333333333336" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="502" y="236.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">1</text>
+<rect x="648" y="216" width="50.666666666666664" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="655" y="236.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">0..N</text>
+<rect x="273" y="296" width="25.333333333333336" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="280" y="316.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">1</text>
+<rect x="273" y="416" width="50.666666666666664" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="280" y="436.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">0..N</text>
+<rect x="983" y="362" width="25.333333333333336" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="990" y="382.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">1</text>
+<rect x="983" y="656" width="50.666666666666664" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="990" y="676.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">0..N</text>
+<rect x="1875" y="221" width="25.333333333333336" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1882" y="241.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">1</text>
+<rect x="2113" y="386" width="50.666666666666664" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="2120" y="406.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">0..N</text>
+<rect x="1603" y="296" width="25.333333333333336" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1610" y="316.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">1</text>
+<rect x="1173" y="656" width="50.666666666666664" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1180" y="676.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">0..N</text>
+<rect x="2143" y="632" width="25.333333333333336" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="2150" y="652.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">1</text>
+<rect x="2143" y="926" width="50.666666666666664" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="2150" y="946.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">0..N</text>
+<rect x="1255" y="936" width="25.333333333333336" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1262" y="956.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">1</text>
+<rect x="1868" y="1036" width="50.666666666666664" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1875" y="1056.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">0..N</text>
+<rect x="665" y="886" width="25.333333333333336" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="672" y="906.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">1</text>
+<rect x="507" y="886" width="50.666666666666664" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="514" y="906.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">1..N</text>
+<rect x="983" y="1001" width="25.333333333333336" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="990" y="1021.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">1</text>
+<rect x="1378" y="1416" width="50.666666666666664" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1385" y="1436.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">0..N</text>
+<text x="50" y="1625.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">Модели M5 и M6 образуют общую схему; ссылки на сущности другого рисунка указаны в полях FK.</text>
+</svg>

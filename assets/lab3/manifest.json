@@ -1,0 +1,44 @@
+{
+  "models": [
+    {
+      "id": "M1",
+      "stem": "m1-context",
+      "notation": "C4"
+    },
+    {
+      "id": "M2",
+      "stem": "m2-containers",
+      "notation": "C4"
+    },
+    {
+      "id": "M3",
+      "stem": "m3-block-sequence",
+      "notation": "UML sequence"
+    },
+    {
+      "id": "M4",
+      "stem": "m4-finish-sequence",
+      "notation": "UML sequence"
+    },
+    {
+      "id": "M5",
+      "stem": "m5-context-er",
+      "notation": "ER"
+    },
+    {
+      "id": "M6",
+      "stem": "m6-results-er",
+      "notation": "ER"
+    },
+    {
+      "id": "M7",
+      "stem": "m7-as-is",
+      "notation": "BPMN 2.0"
+    },
+    {
+      "id": "M8",
+      "stem": "m8-to-be",
+      "notation": "BPMN 2.0"
+    }
+  ]
+}

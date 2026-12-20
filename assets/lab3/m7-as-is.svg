@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2450" height="1200" viewBox="0 0 2450 1200">
+<rect width="100%" height="100%" fill="white"/>
+<text x="50" y="63.56" font-family="Arial,DejaVu Sans,sans-serif" font-size="34" font-weight="700" fill="#18324c">M7 · AS-IS: повторное обращение после обрыва</text>
+<text x="50" y="102.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="400" fill="#52677b">BPMN 2.0 · два участника; контроль внутри пула; пунктир — сообщения клиента</text>
+<rect x="50" y="150" width="2350" height="120" rx="0" fill="#f0f2f5" stroke="#18324c" stroke-width="2"/>
+<text x="90" y="211.0" font-family="Arial,DejaVu Sans,sans-serif" font-size="25" font-weight="700" fill="#18324c">Клиент (внешний участник)</text>
+<rect x="50" y="340" width="2350" height="780" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<text x="70" y="376.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">Обслуживание клиентской ситуации</text>
+<rect x="100" y="400" width="2300" height="720" rx="0" fill="white" stroke="#acbac7" stroke-width="2"/>
+<text x="120" y="438.48" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#18324c">Оператор</text>
+<polyline points="260,535 350,535" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="336.0,529.0 350,535 336.0,541.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="590,535 700,535" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="686.0,529.0 700,535 686.0,541.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="760,535 980,535" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="966.0,529.0 980,535 966.0,541.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="1040,535 1120,535" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1106.0,529.0 1120,535 1106.0,541.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="1360,535 1470,535" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1456.0,529.0 1470,535 1456.0,541.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="1550,535 1840,535" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1826.0,529.0 1840,535 1826.0,541.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="1510,575 1510,690 1630,690 1630,780" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1636.0,766.0 1630,780 1624.0,766.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="1770,855 1970,855 1970,625" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="1964.0,639.0 1970,625 1976.0,639.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="2100,535 2180,535" fill="none" stroke="#18324c" stroke-width="2"/>
+<polygon points="2166.0,529.0 2180,535 2166.0,541.0" fill="#18324c" stroke="#18324c" stroke-width="2"/>
+<polyline points="230,270 230,480 230.0,480 230.0,505" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="236.0,491.0 230.0,505 224.0,491.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<ellipse cx="230.0" cy="270.0" rx="5.0" ry="5.0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="235" y="283" width="146.0" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="242" y="302.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Первый звонок</text>
+<polyline points="730,270 730,480 730.0,480 730.0,505" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="736.0,491.0 730.0,505 724.0,491.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<ellipse cx="730.0" cy="270.0" rx="5.0" ry="5.0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="735" y="283" width="127.33333333333333" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="742" y="302.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Обрыв связи</text>
+<polyline points="1010,270 1010,480 1010.0,480 1010.0,505" fill="none" stroke="#18324c" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="1016.0,491.0 1010.0,505 1004.0,491.0" fill="none" stroke="#18324c" stroke-width="2"/>
+<ellipse cx="1010.0" cy="270.0" rx="5.0" ry="5.0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="1015" y="283" width="135.33333333333331" height="31.650000000000002" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1022" y="302.96" font-family="Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#18324c">Новый звонок</text>
+<ellipse cx="230.0" cy="535.0" rx="30.0" ry="30.0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="217.0" y="526.0" width="26" height="18" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<polyline points="217.0,526.0 230.0,535.0 243.0,526.0" fill="none" stroke="#18324c" stroke-width="1.5"/>
+<text x="154.66666666666669" y="598.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">Первый звонок</text>
+<rect x="350" y="455" width="240" height="170" rx="14" fill="#e5f4ee" stroke="#18324c" stroke-width="2"/>
+<ellipse cx="372.0" cy="473.0" rx="6.0" ry="6.0" fill="white" stroke="#18324c" stroke-width="2"/>
+<polyline points="362,491 362,486 368,482 376,482 382,486 382,491" fill="none" stroke="#18324c" stroke-width="2"/>
+<text x="412.3333333333333" y="522.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">Выяснить</text>
+<text x="378.6666666666667" y="553.37" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">обстоятельства</text>
+<ellipse cx="730.0" cy="535.0" rx="30.0" ry="30.0" fill="white" stroke="#18324c" stroke-width="2"/>
+<ellipse cx="730.0" cy="535.0" rx="25.0" ry="25.0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="717.0" y="526.0" width="26" height="18" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<polyline points="717.0,526.0 730.0,535.0 743.0,526.0" fill="none" stroke="#18324c" stroke-width="1.5"/>
+<text x="651.0" y="598.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">Звонок прерван</text>
+<text x="656.3333333333334" y="626.99" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">до сохранения</text>
+<ellipse cx="1010.0" cy="535.0" rx="30.0" ry="30.0" fill="white" stroke="#18324c" stroke-width="2"/>
+<ellipse cx="1010.0" cy="535.0" rx="25.0" ry="25.0" fill="white" stroke="#18324c" stroke-width="2"/>
+<rect x="997.0" y="526.0" width="26" height="18" rx="0" fill="white" stroke="#18324c" stroke-width="2"/>
+<polyline points="997.0,526.0 1010.0,535.0 1023.0,526.0" fill="none" stroke="#18324c" stroke-width="1.5"/>
+<text x="955.671875" y="598.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">Повторное</text>
+<text x="953.3333333333334" y="626.99" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">обращение</text>
+<rect x="1120" y="455" width="240" height="170" rx="14" fill="#e5f4ee" stroke="#18324c" stroke-width="2"/>
+<ellipse cx="1142.0" cy="473.0" rx="6.0" ry="6.0" fill="white" stroke="#18324c" stroke-width="2"/>
+<polyline points="1132,491 1132,486 1138,482 1146,482 1152,486 1152,491" fill="none" stroke="#18324c" stroke-width="2"/>
+<text x="1190.6666666666667" y="522.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">Открыть</text>
+<text x="1177.328125" y="553.37" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">доступные</text>
+<text x="1200.6666666666667" y="584.4200000000001" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">записи</text>
+<polygon points="1510.0,495 1550,535.0 1510.0,575 1470,535.0" fill="#fff1d9" stroke="#18324c" stroke-width="2"/>
+<text x="1500.6666666666667" y="543.88" font-family="Arial,DejaVu Sans,sans-serif" font-size="32" font-weight="700" fill="#18324c">×</text>
+<text x="1420.671875" y="442.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">Нужных сведений</text>
+<text x="1446.6770833333333" y="470.99" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">достаточно?</text>
+<rect x="1490" y="780" width="280" height="150" rx="14" fill="#e5f4ee" stroke="#18324c" stroke-width="2"/>
+<ellipse cx="1512.0" cy="798.0" rx="6.0" ry="6.0" fill="white" stroke="#18324c" stroke-width="2"/>
+<polyline points="1502,816 1502,811 1508,807 1516,807 1522,811 1522,816" fill="none" stroke="#18324c" stroke-width="2"/>
+<text x="1533.0" y="847.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">Повторно задать</text>
+<text x="1579.0" y="878.37" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">вопросы</text>
+<rect x="1840" y="455" width="260" height="170" rx="14" fill="#e5f4ee" stroke="#18324c" stroke-width="2"/>
+<ellipse cx="1862.0" cy="473.0" rx="6.0" ry="6.0" fill="white" stroke="#18324c" stroke-width="2"/>
+<polyline points="1852,491 1852,486 1858,482 1866,482 1872,486 1872,491" fill="none" stroke="#18324c" stroke-width="2"/>
+<text x="1855.671875" y="522.32" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">Вручную заполнить</text>
+<text x="1908.6666666666667" y="553.37" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#18324c">процедуру</text>
+<ellipse cx="2210.0" cy="535.0" rx="30.0" ry="30.0" fill="white" stroke="#18324c" stroke-width="5"/>
+<text x="2160.671875" y="598.64" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">Сведения</text>
+<text x="2155.6666666666665" y="626.99" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#18324c">сохранены</text>
+<rect x="1653" y="491" width="38.66666666666667" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1660" y="511.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">Да</text>
+<rect x="1523" y="646" width="49.322916666666664" height="33.0" rx="3" fill="white" stroke="white" stroke-width="0"/>
+<text x="1530" y="666.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">Нет</text>
+<text x="55" y="1161.8" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#18324c">Круг — событие; ромб × — выбор; ромб + — параллельность; блок с + — свёрнутый подпроцесс.</text>
+</svg>
